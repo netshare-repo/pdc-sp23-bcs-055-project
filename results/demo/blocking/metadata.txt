@@ -1,0 +1,11 @@
+mode=blocking
+ranks=4
+rows=64
+cols=96
+steps=50
+seed=42
+infection=25
+initial=1
+recovery=7
+interval=1
+checksum=13877687503472575532

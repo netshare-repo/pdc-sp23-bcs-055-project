@@ -1,0 +1,20 @@
+CSC334 PROJECT 4 — EPIDEMIC SPREAD ON A CITY GRID
+================================================
+1. Extract ZIP, open Epidemic-MPI in VS Code, reopen folder in WSL.
+2. In the Ubuntu terminal run these commands separately:
+
+   make
+   python3 scripts/test_serial.py
+   python3 scripts/demo.py
+   python3 scripts/verify.py
+   python3 scripts/benchmark.py
+   python3 scripts/plot_results.py
+
+3. Open results/demo/dashboard.html in your browser.
+4. Review charts/measured_summary.md and docs/design_note.md; write the
+   measured conclusion using your results. Complete and sign the contribution
+   log with your teammate, and commit actual contributions to a private repo.
+
+The included results/serial_demo/dashboard.html is a working preview based
+on actual serial output. MPI testing and parallel timing are pending on WSL.
+See README.md for requirements, commands, flags and troubleshooting.

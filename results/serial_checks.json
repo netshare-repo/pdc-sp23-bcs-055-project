@@ -1,0 +1,101 @@
+[
+  {
+    "rows": 13,
+    "cols": 17,
+    "steps": 20,
+    "seed": 42,
+    "infection": 25,
+    "initial": 10,
+    "recovery": 7,
+    "checksum": 7631304545391862034,
+    "status": "PASS"
+  },
+  {
+    "rows": 19,
+    "cols": 23,
+    "steps": 21,
+    "seed": 7,
+    "infection": 25,
+    "initial": 10,
+    "recovery": 7,
+    "checksum": 4209221733100587405,
+    "status": "PASS"
+  },
+  {
+    "rows": 8,
+    "cols": 13,
+    "steps": 13,
+    "seed": 42,
+    "infection": 100,
+    "initial": 10,
+    "recovery": 3,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "rows": 9,
+    "cols": 1,
+    "steps": 12,
+    "seed": 42,
+    "infection": 100,
+    "initial": 25,
+    "recovery": 2,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "rows": 11,
+    "cols": 9,
+    "steps": 15,
+    "seed": 42,
+    "infection": 0,
+    "initial": 0,
+    "recovery": 7,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "rows": 9,
+    "cols": 7,
+    "steps": 5,
+    "seed": 42,
+    "infection": 100,
+    "initial": 100,
+    "recovery": 1,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "rows": 9,
+    "cols": 11,
+    "steps": 0,
+    "seed": 42,
+    "infection": 25,
+    "initial": 10,
+    "recovery": 7,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "rows": 1,
+    "cols": 1,
+    "steps": 5,
+    "seed": 42,
+    "infection": 100,
+    "initial": 100,
+    "recovery": 2,
+    "checksum": 7718450949043144302,
+    "status": "PASS"
+  },
+  {
+    "rows": 7,
+    "cols": 11,
+    "steps": 10,
+    "seed": 18446744073709551615,
+    "infection": 50,
+    "initial": 20,
+    "recovery": 4,
+    "checksum": 16430880384581611810,
+    "status": "PASS"
+  }
+]

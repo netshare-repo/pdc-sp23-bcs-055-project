@@ -1,0 +1,394 @@
+[
+  {
+    "case": "regular",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "regular",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 12039980851119403849,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "uneven",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 8317628734870359128,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_row_per_rank",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 5247892072250745693,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "one_column",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 7043137196301439654,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "no_infection",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 9203575710908105271,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "all_infected",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 10897673446972802040,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "blocking",
+    "ranks": 1,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "blocking",
+    "ranks": 2,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "blocking",
+    "ranks": 4,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "blocking",
+    "ranks": 8,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "nonblocking",
+    "ranks": 1,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "nonblocking",
+    "ranks": 2,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "nonblocking",
+    "ranks": 4,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  },
+  {
+    "case": "zero_steps",
+    "mode": "nonblocking",
+    "ranks": 8,
+    "checksum": 226534231934602075,
+    "status": "PASS"
+  }
+]
